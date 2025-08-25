@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EMR", "EMR\EMR.csproj", "{9DD3CB67-6077-43DF-B18B-F2219912D35C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EMR.Tests", "EMR.Tests\EMR.Tests.csproj", "{6FFFE9EC-1BF7-4D02-9530-729912D1F3A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9DD3CB67-6077-43DF-B18B-F2219912D35C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DD3CB67-6077-43DF-B18B-F2219912D35C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DD3CB67-6077-43DF-B18B-F2219912D35C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DD3CB67-6077-43DF-B18B-F2219912D35C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FFFE9EC-1BF7-4D02-9530-729912D1F3A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FFFE9EC-1BF7-4D02-9530-729912D1F3A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FFFE9EC-1BF7-4D02-9530-729912D1F3A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FFFE9EC-1BF7-4D02-9530-729912D1F3A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {09849746-A32A-4DBB-A3F0-487CD437F459}
+	EndGlobalSection
+EndGlobal
